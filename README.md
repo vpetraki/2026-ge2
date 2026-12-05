@@ -219,51 +219,53 @@
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/8b668630-a1d6-4b2f-96eb-7216d91109dd" width="235">
-      <p><em>Εικόνα 1 – Αρχική οθόνη</em></p>
+      <p><em>Εικόνα 1 – Αρχική – Αγροτεμάχια</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/f3eb339d-2528-476a-804d-11dacd370169" width="235">
-      <p><em>Εικόνα 2 - </em></p>
+      <p><em>Εικόνα 2 - Κατάσταση αγροτεμαχίου</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/67026024-0071-4c72-bc24-5e6753ab6da9" width="235">
-      <p><em>Εικόνα 3 - </em></p>
+      <p><em>Εικόνα 3 - Αιτιολόγηση πρότασης άρδευσης</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ef48be9d-e329-4fbe-9376-e6e8cc617601" width="235">
-      <p><em>Εικόνα 4 - </em></p>
+      <p><em>Εικόνα 4 - Σύγκριση επιλογών άρδευσης</em></p>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/c12c7949-d034-45dc-ac46-b2669210760a" width="235">
-      <p><em>Εικόνα 5 - </em></p>
+      <p><em>Εικόνα 5 - Επιβεβαίωση προγράμματος</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ac3cd275-f545-4fa1-9c45-c5f820a8be96" width="235">
-      <p><em>Εικόνα 6 - </em></p>
+      <p><em>Εικόνα 6 - Επιτυχής προγραμματισμός</em></p>
     </td>
+  </tr>
+  <tr
     <td align="center">
       <img src="https://github.com/user-attachments/assets/446a4ff3-d865-400c-8468-fe390c5926a1" width="235">
-      <p><em>Εικόνα 7 - </em></p>
+      <p><em>Εικόνα 7 - Ειδοποίηση στο smartwatch</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/533cc39c-6dbb-4bf4-aa01-2ab70baacfab" width="235">
-      <p><em>Εικόνα 8 - </em></p>
+      <p><em>Εικόνα 8 - Κατάσταση αγροτεμαχίου στο smartphone</em></p>
+    </td>
+     <td align="center">
+      <img src="https://github.com/user-attachments/assets/311d58f5-22b2-4368-8f90-369fb6f32b17" width="235">
+      <p><em>Εικόνα 9 -	Σύγκριση άρδευσης και φωτοβολταϊκής ενέργειας</em></p>
     </td>
   </tr>
-    <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/311d58f5-22b2-4368-8f90-369fb6f32b17" width="235">
-      <p><em>Εικόνα 9 - </em></p>
-    </td>
+  <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/f79757fa-4672-444c-8a20-3d2f053996ed" width="235">
-      <p><em>Εικόνα 10 - </em></p>
+      <p><em>Εικόνα 10 - Επιβεβαίωση προγραμματισμού</em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/2e9f5686-f665-49d8-a4c7-54ed32b6b99d" width="235">
-      <p><em>Εικόνα 11 - </em></p>
+      <p><em>Εικόνα 11 - Ολοκλήρωση άρδευσης – Ειδοποίηση smartwatch</em></p>
   </tr>
 </table>
 
