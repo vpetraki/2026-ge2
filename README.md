@@ -99,7 +99,7 @@
 [5 μονάδες]
 
 #### Απάντηση
-<div style="text-align: justify;">
+<div align="justify">
   
 **Εφαρμογή SmartFarm**
   
@@ -118,7 +118,7 @@
 [5 μονάδες]
 
 #### Απάντηση
-<div style="text-align: justify;">
+<div align="justify">
   
 **ΠΕΡΣΟΝΕΣ**
 
@@ -150,7 +150,7 @@
 Για τη Μαρία, το SmartFarm πρέπει να προσφέρει αναλυτικά δεδομένα, σύγκριση εναλλακτικών προγραμμάτων άρδευσης και σύντομες ειδοποιήσεις στο smartwatch. Επίσης η εφαρμογή θα πρέπει να υποστηρίζει ομαλή μετάβαση από την ειδοποίηση του smartwatch στην αναλυτική οθόνη του smartphone.
 </div>
 
-<div style="text-align: justify;">
+<div align="justify">
   
 **Σενάρια Χρήσης**
 
@@ -210,7 +210,7 @@
 [10 μονάδες]
 
 #### Απάντηση
-<div style="text-align: justify;">
+<div align="justify">
 
 Από το http://xr-prototyping.org/ επιλέχθηκε η εφαρμογή Marvel Pop: https://marvelapp.com/pop για τον σχεδιασμό των οθονών χαμηλής πιστότητας του υοδείγματος.
 
