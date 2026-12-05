@@ -454,21 +454,21 @@ Mobile-first, responsive σχεδίαση.
   <tr>
      <td align="center">
       <img src="https://github.com/user-attachments/assets/6c7b0052-7bce-4638-8c32-d46b8ef56699" width="235">
-      <p><em>Εικόνα 15 - </em></p>
+      <p><em>Εικόνα 12 - </em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/6c97443c-cbd4-4736-adda-2a98de530ea4" width="235">
-      <p><em>Εικόνα 12 -</em></p>
+      <p><em>Εικόνα 13 -</em></p>
     </td>   
   </tr>
    <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/cb517d26-21df-4200-b131-fe8e22df4e09" width="235">
-      <p><em>Εικόνα 13 - </em></p>
+      <p><em>Εικόνα 14 - </em></p>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/b7c64169-255f-4167-8dbe-8ed1c06da7ae" width="235">
-      <p><em>Εικόνα 14 - </em></p>
+      <p><em>Εικόνα 15 - </em></p>
     </td>   
   </tr>
 </table>
