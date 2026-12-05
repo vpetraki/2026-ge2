@@ -483,8 +483,32 @@ Mobile-first, responsive σχεδίαση.
 Για να είναι δίκαιη η σύγκριση δόθηκε στο Base44 ακριβώς η περιγραφή και τα ίδια αρχεία που είχαν δοθεί και στο Lovable.
 
 **Διορθωτικά Promts**
+Δεν υπήρξαν.
 
 **Αποτέλεσμα υλοποίησης:**
+
+<table>
+  <tr>
+     <td align="center">
+      <img src="https://github.com/user-attachments/assets/fcec9fd1-f73a-4727-8af5-e7df0eac6629" width="335">
+      <p><em>Εικόνα 16 - Οθόνη σύγκρισης επιλογών άρδευσης στο Base44, με επιλεγμένο το πρόγραμμα «Άρδευση τώρα»</em></p>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a4e5ce19-3065-42f4-a33f-0a3fee32d265" width="335">
+      <p><em>Εικόνα 17 - Οθόνη σύγκρισης επιλογών άρδευσης, με επιλεγμένο το εναλλακτικό πρόγραμμα «Άρδευση αργότερα»</em></p>
+    </td>   
+  </tr>
+   <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/dc037834-c448-4734-b1e4-40122d9acd8a" width="335">
+      <p><em>Εικόνα 18 - Οθόνη επιβεβαίωσης του επιλεγμένου προγράμματος «Άρδευση αργότερα», με αναλυτική παρουσίαση των στοιχείων του</em></p>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e829e99f-56f0-48f8-bac1-b827c165065f" width="335">
+      <p><em>Εικόνα 19 - Οθόνη επιβεβαίωσης με εμφάνιση μηνύματος επιτυχούς προγραμματισμού άρδευσης</em></p>
+    </td>   
+  </tr>
+</table>
 
 **Σύνδεσμος εφαρμογής Base44:** 
 
