@@ -215,7 +215,17 @@
 Από το http://xr-prototyping.org/ επιλέχθηκε η εφαρμογή Marvel Pop: https://marvelapp.com/pop για τον σχεδιασμό των οθονών χαμηλής πιστότητας του υοδείγματος.
 
 **Ενδεικτικές, χαμηλής πιστότητας,  οθόνες εφαρμογής**<br>
-<img src="https://github.com/user-attachments/assets/a02ac187-e574-444f-90ff-5ec63e801cab" width="235">
+<img src="https://github.com/user-attachments/assets/8b668630-a1d6-4b2f-96eb-7216d91109dd" width="235">
+<img src="https://github.com/user-attachments/assets/f3eb339d-2528-476a-804d-11dacd370169" width="235">
+<img src="https://github.com/user-attachments/assets/67026024-0071-4c72-bc24-5e6753ab6da9" width="235">
+<img src="https://github.com/user-attachments/assets/ef48be9d-e329-4fbe-9376-e6e8cc617601" width="235">
+<img src="https://github.com/user-attachments/assets/c12c7949-d034-45dc-ac46-b2669210760a" width="235">
+<img src="https://github.com/user-attachments/assets/ac3cd275-f545-4fa1-9c45-c5f820a8be96" width="235">
+<img src="https://github.com/user-attachments/assets/446a4ff3-d865-400c-8468-fe390c5926a1" width="235">
+<img src="https://github.com/user-attachments/assets/533cc39c-6dbb-4bf4-aa01-2ab70baacfab" width="235">
+<img src="https://github.com/user-attachments/assets/311d58f5-22b2-4368-8f90-369fb6f32b17" width="235">
+<img src="https://github.com/user-attachments/assets/f79757fa-4672-444c-8a20-3d2f053996ed" width="235">
+<img src="https://github.com/user-attachments/assets/2e9f5686-f665-49d8-a4c7-54ed32b6b99d" width="235">
 
 </div>
 
