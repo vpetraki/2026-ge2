@@ -212,7 +212,7 @@
 #### Απάντηση
 <div align="justify">
 
-Από το http://xr-prototyping.org/ επιλέχθηκε η εφαρμογή Marvel Pop: https://marvelapp.com/pop για τον σχεδιασμό των οθονών χαμηλής πιστότητας του υοδείγματος.
+Από το http://xr-prototyping.org/ επιλέχθηκε η εφαρμογή Marvel Pop: https://marvelapp.com/pop για τον σχεδιασμό των οθονών χαμηλής πιστότητας του υποδείγματος.
 
 **Ενδεικτικές, χαμηλής πιστότητας,  οθόνες εφαρμογής**<br>
 <img src="https://github.com/user-attachments/assets/8b668630-a1d6-4b2f-96eb-7216d91109dd" width="235">
