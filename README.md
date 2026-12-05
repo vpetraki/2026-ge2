@@ -12,7 +12,7 @@
 
 Πατήστε το κουμπί της επεξεργασίας και συμπληρώστε τα παρακάτω στοιχεία:
 
-Αποθετήριο:  **https://github.com/vpetraki/my-cv-page**
+Αποθετήριο:  **[2026-ge2](https://github.com/vpetraki/2026-ge2)**
 
 ΑΜ:**172766**
 
@@ -225,6 +225,8 @@
 <div align="justify">
 
 Από το http://xr-prototyping.org/ επιλέχθηκε η εφαρμογή Marvel Pop: https://marvelapp.com/pop για τον σχεδιασμό των οθονών χαμηλής πιστότητας του υποδείγματος.
+
+**Προβολή διαδραστικού πρωτοτύπου SmartFarm:**    https://marvelapp.com/prototype/b13g278
 
 **Ενδεικτικές, χαμηλής πιστότητας,  οθόνες εφαρμογής**<br>
 
