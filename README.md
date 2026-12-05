@@ -453,26 +453,26 @@ Mobile-first, responsive σχεδίαση.
 <table>
   <tr>
      <td align="center">
-      <img src="https://github.com/user-attachments/assets/6c7b0052-7bce-4638-8c32-d46b8ef56699" width="235">
-      <p><em>Εικόνα 12 - </em></p>
+      <img src="https://github.com/user-attachments/assets/6c7b0052-7bce-4638-8c32-d46b8ef56699" width="335">
+      <p><em>Εικόνα 12 - Οθόνη σύγκρισης επιλογών άρδευσης στο Lovable, με επιλεγμένο το πρόγραμμα «Άρδευση τώρα»</em></p>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/6c97443c-cbd4-4736-adda-2a98de530ea4" width="235">
-      <p><em>Εικόνα 13 -</em></p>
+      <img src="https://github.com/user-attachments/assets/6c97443c-cbd4-4736-adda-2a98de530ea4" width="335">
+      <p><em>Εικόνα 13 - Οθόνη σύγκρισης επιλογών άρδευσης, με επιλεγμένο το εναλλακτικό πρόγραμμα «Άρδευση αργότερα»</em></p>
     </td>   
   </tr>
    <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/cb517d26-21df-4200-b131-fe8e22df4e09" width="235">
-      <p><em>Εικόνα 14 - </em></p>
+      <img src="https://github.com/user-attachments/assets/cb517d26-21df-4200-b131-fe8e22df4e09" width="335">
+      <p><em>Εικόνα 14 - Οθόνη επιβεβαίωσης του επιλεγμένου προγράμματος «Άρδευση αργότερα», με αναλυτική παρουσίαση των στοιχείων του</em></p>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b7c64169-255f-4167-8dbe-8ed1c06da7ae" width="235">
-      <p><em>Εικόνα 15 - </em></p>
+      <img src="https://github.com/user-attachments/assets/b7c64169-255f-4167-8dbe-8ed1c06da7ae" width="335">
+      <p><em>Εικόνα 15 - Οθόνη επιβεβαίωσης με εμφάνιση μηνύματος επιτυχούς προγραμματισμού άρδευσης</em></p>
     </td>   
   </tr>
 </table>
-    
+Στις παραπάνω εικόνες φαίνεται μεταξύ της 12ης και 13ης εικόνας ότι με το που αλλάζει η επιλογή, αλλάζει και η επεξήγηση της εφαρμογής της τρέχουσας επιλογής.
 
 
 **Σύνδεσμος εφαρμογής:** [URL εφαρμογής](URL)
