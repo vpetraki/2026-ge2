@@ -322,11 +322,18 @@
 
 
 #### Βιβλιογραφία
+
+<div align="justify">
+  
 [1] Khaled Obaideen, Bashria A.A. Yousef, Maryam Nooman AlMallahi, Yong Chai Tan, Montaser Mahmoud, Hadi Jaber, Mohamad Ramadan,
 An overview of smart irrigation systems using IoT, Energy Nexus, Volume 7, 2022, 100124, ISSN 2772-4271,
 https://doi.org/10.1016/j.nexus.2022.100124.
 (https://www.sciencedirect.com/science/article/pii/S2772427122000791)
+
 [2] Jaiswal, N., Kumar, T. V., & Shukla, C. (2025). Smart drip irrigation systems using IoT: A review of architectures, machine learning models, and emerging trends. Discover Agriculture, 3, Article 253. 
 https://doi.org/10.1007/s44279-025-00430-1
+
 [3] Ghazi, N. M., Tahir, H. T., Othman, S. S., Hawar, D. A., Abdulkadir, M. A., & Korkmaz, C. (2025). Smart irrigation systems: A comprehensive review of IoT, AI, and sustainable agriculture technologies. Kirkuk University Journal for Agricultural Sciences, 16(4), 266–281 
 https://doi.org/10.58928/ku25.16429
+
+</div>
