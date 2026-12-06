@@ -595,7 +595,7 @@ Mobile-first, responsive σχεδίαση.
   <tr>
      <td align="center">
       <img src="https://github.com/user-attachments/assets/3dc60ba3-595e-461f-b091-35df84e4fc32" width="335">
-      <p><em>Εικόνα 17 - Base44 - Μη σύνδεση με Github/em></p>
+      <p><em>Εικόνα 17 - Base44 - Μη σύνδεση με Github</em></p>
     </td>
   </tr>
   </table>
