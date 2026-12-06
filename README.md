@@ -601,6 +601,7 @@ Mobile-first, responsive σχεδίαση.
   </tr>
   </table>
 
+<img width="1918" height="1015" alt="Base44_code" src="https://github.com/user-attachments/assets/92f870fc-47cf-4067-8767-89e6639a16f9" />
 </div>
 
 ### Ερώτημα 2 – Ευρετική αξιολόγηση
