@@ -591,7 +591,14 @@ Mobile-first, responsive σχεδίαση.
 
 **Πηγαίος κώδικας (Base44):** 
 Η δωρεάν έκδοση του Base44 δεν επιτρέπει σύνδεση με το github όπως φαίνεται παρακάτω.
-<img src="https://github.com/user-attachments/assets/3dc60ba3-595e-461f-b091-35df84e4fc32" width="335">
+<table>
+  <tr>
+     <td align="center">
+      <img src="https://github.com/user-attachments/assets/3dc60ba3-595e-461f-b091-35df84e4fc32" width="335">
+      <p><em>Εικόνα 17 - Base44 - Μη σύνδεση με Github/em></p>
+    </td>
+  </tr>
+  </table>
 
 
 </div>
