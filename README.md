@@ -596,12 +596,29 @@ Mobile-first, responsive σχεδίαση.
   <tr>
      <td align="center">
       <img src="https://github.com/user-attachments/assets/3dc60ba3-595e-461f-b091-35df84e4fc32" width="335">
-      <p><em>Εικόνα 17 - Base44 - Μη σύνδεση με Github</em></p>
+      <p><em>Εικόνα 20 - Base44 - Μη σύνδεση με Github</em></p>
     </td>
   </tr>
   </table>
 
-<img width="1918" height="1015" alt="Base44_code" src="https://github.com/user-attachments/assets/92f870fc-47cf-4067-8767-89e6639a16f9" />
+Ακολουθούν αντιπροσωπευτικά printscreen με τον πηγαίο κώδικα για κάθε εφαρμογή.
+
+<table>
+  <tr>
+     <td align="center">
+      <img src="https://github.com/user-attachments/assets/461ef9fd-c9c8-4e68-8976-185ae395ebb6" width="900">
+      <p><em>Εικόνα 21 - Ενδεικτικό απόσπασμα πηγαίου κώδικα React/TypeScript της εφαρμογής SmartFarm, όπως δημιουργήθηκε με το Lovable</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/92f870fc-47cf-4067-8767-89e6639a16f9" width="900">
+      <p><em>Εικόνα 22 - Ενδεικτικό απόσπασμα πηγαίου κώδικα React/JavaScript της εφαρμογής SmartFarm στο Base44, με τη διαχείριση επιλογής, επιβεβαίωσης και ακύρωσης προγράμματος άρδευσης</em></p>
+    </td>
+  </tr>
+  </table>
+
+
 </div>
 
 ### Ερώτημα 2 – Ευρετική αξιολόγηση
