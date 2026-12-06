@@ -589,6 +589,11 @@ Mobile-first, responsive σχεδίαση.
 
 **Πηγαίος κώδικας (Lovable):** https://github.com/vpetraki/smartfarm-irrigation-compass
 
+**Πηγαίος κώδικας (Base44):** 
+Η δωρεάν έκδοση του Base44 δεν επιτρέπει σύνδεση με το github όπως φαίνεται παρακάτω.
+<img src="https://github.com/user-attachments/assets/3dc60ba3-595e-461f-b091-35df84e4fc32" width="335">
+
+
 </div>
 
 ### Ερώτημα 2 – Ευρετική αξιολόγηση
