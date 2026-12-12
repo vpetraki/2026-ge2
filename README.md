@@ -136,6 +136,8 @@ https://github.com/sdy60-2026/site/pull/35
 
 https://github.com/sdy60-2026/site/pull/36
 
+https://github.com/sdy60-2026/figure/pull/11
+
 
 https://site-u9ul.netlify.app/
 </div>
