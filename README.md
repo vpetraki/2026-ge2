@@ -134,6 +134,8 @@ https://github.com/sdy60-2026/site/pull/34
 
 https://github.com/sdy60-2026/site/pull/35
 
+https://github.com/sdy60-2026/site/pull/36
+
 </div>
 
 ## Μέρος B – Σχεδίαση (Μικρές ομάδες): 20 μονάδες
