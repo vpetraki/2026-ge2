@@ -123,6 +123,12 @@
 
 Άδεια χρήσης: Creative Commons CC0 1.0
 
+
+**Pull Requests:**
+
+https://github.com/sdy60-2026/images/pull/7
+https://github.com/sdy60-2026/figure/pull/10
+
 </div>
 
 ## Μέρος B – Σχεδίαση (Μικρές ομάδες): 20 μονάδες
