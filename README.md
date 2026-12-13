@@ -422,8 +422,24 @@ https://github.com/sdy60-2026/figure/pull/11
   </tr>
 </table>
 
+**Σενάριο χρήσης 2 - Μανώλης Καλέργης**
 
-**Δεν δημιουργήθηκαν οθόνες χαμηλής πιστότητας για το τρίτο σενάριο**
+<table>
+  <tr>
+    <td>
+     <img src="https://github.com/user-attachments/assets/85be66a6-928d-4c51-9e9c-c5d5a8f89821" width="235">
+      <p><em>Εικόνα 11 - Ολοκλήρωση άρδευσης – Ειδοποίηση smartwatch</em></p>
+    </td>
+    <td>
+     <img src="https://github.com/user-attachments/assets/d522cece-f0d6-43a3-a24a-1f646163ca4c" width="235">
+      <p><em>Εικόνα 11 - Ολοκλήρωση άρδευσης – Ειδοποίηση smartwatch</em></p>
+    </td>
+    <td>
+     <img src="https://github.com/user-attachments/assets/e56dc7bd-4e97-4d8f-b5b6-cd878dd09899" width="235">
+      <p><em>Εικόνα 11 - Ολοκλήρωση άρδευσης – Ειδοποίηση smartwatch</em></p>
+    </td>
+  </tr>
+</table>
 
 
 </div>
