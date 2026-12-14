@@ -1,0 +1,56 @@
+name: Build SmartFarm PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - build_report.py
+      - .github/workflows/build-pdf.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Pandoc and Greek fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc fonts-dejavu-core
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install PDF generation libraries
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install requests beautifulsoup4 pillow playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Generate PDF (including remote images)
+        run: python build_report.py
+
+      - name: Make PDF available as Actions artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SmartFarm-Report-PDF
+          path: SDY60_2ERG_PETRAKI_VASILIKI.pdf
+          if-no-files-found: error
+
+      - name: Commit current PDF into repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SDY60_2ERG_PETRAKI_VASILIKI.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Update PDF from README.md [skip ci]"
+            git push
+          fi
